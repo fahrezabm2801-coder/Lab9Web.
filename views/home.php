@@ -1,0 +1,1 @@
+<section class="panel"><h2>Home</h2><p>Halaman Home menggunakan header dan footer bersama.</p></section>
