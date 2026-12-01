@@ -68,16 +68,21 @@ Lab9Web_Integrasi_Latihan1/
 
 ## 5. Screenshot 
 **a) Struktur Direktori**
-![imge alt](https://github.com/fahrezabm2801-coder/Lab9Web./blob/25b4f9263c2c1ad31133f03e37deaca3bde707cf/struktur%20direktori_lab9.png) 
+
+
+![imge alt](https://github.com/fahrezabm2801-coder/Lab9Web./blob/25b4f9263c2c1ad31133f03e37deaca3bde707cf/struktur%20direktori_lab9.png)
+
+
+
 **b) Template**
 ![imge alt](https://github.com/fahrezabm2801-coder/Lab9Web./blob/25b4f9263c2c1ad31133f03e37deaca3bde707cf/tamplate_lab9.png) 
-**a) Function**
+**c) Function**
 ![imge alt](https://github.com/fahrezabm2801-coder/Lab9Web./blob/25b4f9263c2c1ad31133f03e37deaca3bde707cf/function_lab9.png) 
 ![imge alt](https://github.com/fahrezabm2801-coder/Lab9Web./blob/25b4f9263c2c1ad31133f03e37deaca3bde707cf/function%20code_lab9.png) 
-**a) Routing Gagal Dan Berhasil**
+**d) Routing Gagal Dan Berhasil**
 ![imge alt](https://github.com/fahrezabm2801-coder/Lab9Web./blob/25b4f9263c2c1ad31133f03e37deaca3bde707cf/roating%20gagal_lab9.png) 
 ![imge alt](https://github.com/fahrezabm2801-coder/Lab9Web./blob/25b4f9263c2c1ad31133f03e37deaca3bde707cf/roating%20berhasil_lab9.png) 
-**a) CRUD**
+**e) CRUD**
 ![imge alt](https://github.com/fahrezabm2801-coder/Lab9Web./blob/25b4f9263c2c1ad31133f03e37deaca3bde707cf/Data%20barang_lab9.png) 
 ![imge alt](https://github.com/fahrezabm2801-coder/Lab9Web./blob/25b4f9263c2c1ad31133f03e37deaca3bde707cf/tambah%20barang_lab9.png) 
 ![imge alt](https://github.com/fahrezabm2801-coder/Lab9Web./blob/25b4f9263c2c1ad31133f03e37deaca3bde707cf/ubah%20barang_lab9.png) 
